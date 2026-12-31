@@ -339,7 +339,7 @@ local localization = qLocalization.new({
         mc_upd_m_ask = "Ask",
         mc_upd_m_auto = "Auto",
         mc_upd_m_off = "Off",
-        mc_upd_status_lbl = "v1.0.0",
+        mc_upd_status_lbl = "v1.0.1",
         mc_upd_st_idle = "%s (latest)",
         mc_upd_st_checking = "%s (checking...)",
         mc_upd_st_downloading = "Downloading %s...",
@@ -808,7 +808,7 @@ local localization = qLocalization.new({
         mc_upd_m_ask = "Спрашивать",
         mc_upd_m_auto = "Авто",
         mc_upd_m_off = "Выкл",
-        mc_upd_status_lbl = "v1.0.0",
+        mc_upd_status_lbl = "v1.0.1",
         mc_upd_st_idle = "%s (последняя)",
         mc_upd_st_checking = "%s (проверка...)",
         mc_upd_st_downloading = "Скачиваем %s...",
@@ -2555,7 +2555,7 @@ for _, spec in ipairs(SafeguardRules.dodge_stats) do
 end
 
 local K = {
-    VERSION = "v1.0.0",
+    VERSION = "v1.0.1",
     DB_KEY = "meepo_pro",
     UPD_FILE = "OpenAI Five Meepo.lua",
     UPD_CHECK_SEC = 1800,
@@ -14528,7 +14528,9 @@ do
         end
         local slots = portrait_slots(screen, n, S.now)
         hide_native_portraits()
-        local sc = math.min(ui.hud_scale:Get() / 100, (screen.x - 12) / 200, (screen.y - 12) / (28 + 92 * n))
+        local top = math.ceil(screen.y * 0.11)
+        local bottom = math.floor(screen.y * 0.70)
+        local sc = math.min(ui.hud_scale:Get() / 100, (screen.x - 12) / 200, (bottom - top - 8) / (28 + 92 * n))
         local face = slots[1] and slots[1].w and Utils.rint(slots[1].w) or Utils.rint(64 * sc)
         face = math.max(Utils.rint(52 * sc), math.min(face, Utils.rint(72 * sc)))
         local row_h = face + math.ceil(13 * sc)
@@ -14538,6 +14540,7 @@ do
         local x = slots[1] and Utils.rint(slots[1].x) or Utils.rint(12 * sc)
         local y = slots[1] and Utils.rint(slots[1].y) or Utils.rint(140 * sc)
         local h = n * (row_h + gap) - gap + th + gap
+        y = math.max(top, math.min(y, bottom - h))
         local panel = place_panel(screen, row_w, h, x, y)
         panel.tip, panel.tip_glyph = nil, nil
         for i, u in ipairs(S.units) do
@@ -14936,8 +14939,8 @@ do
         local height = #rows * line + pad * 2
         local x = math.max(4, math.min(panel.x, screen.x - width - 4))
         local y = panel.y - height - pad
-        if y < 4 then y = panel.y + panel.height + pad end
-        if y + height > screen.y - 4 then
+        if y < 4 or (x < screen.x * 0.16 and y < screen.y * 0.105) then y = panel.y + panel.height + pad end
+        if y + height > screen.y - 4 or (x < screen.x * 0.16 and y + height > screen.y * 0.70 and panel.y < screen.y * 0.70) then
             x = panel.x + panel.width + pad
             if x + width > screen.x - 4 then x = math.max(4, panel.x - width - pad) end
             y = math.max(4, math.min(panel.y, screen.y - height - 4))

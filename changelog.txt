@@ -1,3 +1,9 @@
+[v1.0.1]
+ru:
+- Панель портретов учитывает место для статистики Dota и мини-карты. Если над портретами тесно, якорь и сетки отображаются под кнопками или сбоку.
+en:
+- The portrait panel reserves space for Dota stats and the minimap. Anchor and Earthbind details move below the controls or beside the panel when needed.
+
 [v1.0.0]
 ru:
 - Добавлено автоматическое обновление из публичного GitHub-репозитория.
