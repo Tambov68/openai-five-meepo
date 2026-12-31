@@ -1,0 +1,31 @@
+name: "Предложить улучшение / Feature request"
+description: "Опиши игровой момент и ожидаемое поведение / Describe the situation and expected behavior"
+title: "[Idea] "
+body:
+  - type: dropdown
+    id: area
+    attributes:
+      label: "Раздел / Area"
+      options:
+        - "Комбо / Combo"
+        - "Спасение и якорь / Rescue and anchor"
+        - "Уклонение / Dodge"
+        - "Автофарм / Auto Farm"
+        - "Интерфейс / HUD"
+        - "Другое / Other"
+    validations:
+      required: true
+  - type: textarea
+    id: situation
+    attributes:
+      label: "Что происходит в игре? / What happens in the game?"
+      description: "Укажи героя, предметы и важные условия. / Include the hero, items and relevant conditions."
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: "Что должен сделать Мипо? / What should Meepo do?"
+      description: "Как проверить результат в лобби? / How could we check it in a lobby?"
+    validations:
+      required: true

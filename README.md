@@ -1,6 +1,7 @@
 <div align="center">
   <img src="docs/cover.jpg" width="100%" alt="OpenAI Five Meepo · Umbrella · Lua 5.4">
-  <p><strong><a href="#русский">Русский</a>　·　<a href="#english">English</a>　·　<a href="#hud">HUD</a>　·　<a href="https://github.com/Tambov68/openai-five-meepo/releases">Releases</a>　·　<a href="https://github.com/Tambov68/openai-five-meepo/issues/new/choose">Bug report</a></strong></p>
+  <p><strong>5 Meepos. One Mind.</strong></p>
+  <p><strong><a href="#русский">Русский</a>　·　<a href="#english">English</a>　·　<a href="#replay">Dig + Poof</a>　·　<a href="#hud">HUD</a>　·　<a href="https://github.com/Tambov68/openai-five-meepo/releases">Releases</a>　·　<a href="https://github.com/Tambov68/openai-five-meepo/issues/new/choose">Bug report</a></strong></p>
   <p>
     <a href="https://github.com/Tambov68/openai-five-meepo/releases/latest"><img alt="Release" src="https://img.shields.io/github/v/release/Tambov68/openai-five-meepo?style=flat-square&amp;labelColor=111B2B&amp;color=55D7FF&amp;label=Release"></a>
     <a href="https://github.com/Tambov68/openai-five-meepo/releases"><img alt="Release assets" src="https://img.shields.io/github/downloads/Tambov68/openai-five-meepo/total?style=flat-square&amp;labelColor=111B2B&amp;color=F7BD59&amp;label=Release%20downloads"></a>
@@ -8,9 +9,14 @@
     <a href="https://github.com/Tambov68/openai-five-meepo/stargazers"><img alt="Stars" src="https://img.shields.io/github/stars/Tambov68/openai-five-meepo?style=flat-square&amp;labelColor=111B2B&amp;color=F7BD59&amp;label=Stars"></a>
   </p>
   <p><a href="https://raw.githubusercontent.com/Tambov68/openai-five-meepo/main/OpenAI%20Five%20Meepo.lua"><img alt="Download / Скачать Lua" src="https://img.shields.io/badge/Download%20%2F%20%D0%A1%D0%BA%D0%B0%D1%87%D0%B0%D1%82%D1%8C-OpenAI%20Five%20Meepo.lua-55D7FF?style=for-the-badge&amp;labelColor=111B2B"></a></p>
-  <p><strong><a href="https://raw.githubusercontent.com/Tambov68/openai-five-meepo/main/docs/Meepo-Quickstart-Discord.mp4">▶ Видео / Video · 1:30</a>　·　<a href="docs/Meepo-Settings.txt">⚙ Настройки / Settings · RU + EN</a></strong></p>
+  <p><strong><a href="https://raw.githubusercontent.com/Tambov68/openai-five-meepo/main/docs/Meepo-Quickstart-Discord.mp4">▶ Скачать видео / Download · 1:30</a>　·　<a href="docs/Meepo-Settings.txt">⚙ Настройки / Settings · RU + EN</a></strong></p>
   <sub>Independent project by <a href="https://github.com/Tambov68">kingpornhub</a> · Unaffiliated with OpenAI · <a href="version.txt">Version</a> · <a href="changelog.txt">Changelog</a></sub>
 </div>
+
+<p align="center">
+  <a href="https://raw.githubusercontent.com/Tambov68/openai-five-meepo/main/docs/Meepo-Quickstart-Discord.mp4"><img src="docs/guide-preview.jpg" width="680" alt="Скачать видео · Download video · Setup and five-bot fight with HP and cooldowns"></a><br>
+  <sub>00:00 Настройка / Setup　·　01:00 Бой / Fight　·　01:14 Dig　·　01:23 Poof</sub>
+</p>
 
 > [!IMPORTANT]
 > **Отключи штатный Meepo от rayM** в **Скрипты → Список → Cloud scripts**. Два скрипта могут отдавать противоречивые приказы одним и тем же клонам. Safeguard настраивается отдельно.
@@ -35,6 +41,19 @@
 4. В тестовом лобби проверь захват цели и ручной отвод одного клона. Для проверки якоря включи **«Якорь»** и дождись статуса **«Якорь на фонтане»** на панели.
 
 [Возможности](#возможности) · [Клавиши](#клавиши) · [Вопросы](#вопросы) · [Сообщить об ошибке](https://github.com/Tambov68/openai-five-meepo/issues/new/choose)
+
+<details>
+<summary>Совместимость и настройка под себя</summary>
+
+| Модуль | Что проверить |
+|---|---|
+| Meepo от rayM | Выключи в Cloud scripts. Оставь одну копию локального скрипта. |
+| Safeguard | Если используешь оба доджера, включи «Согласовать с Umbrella». OpenAI Five берёт на себя Dig и выбранные правила уклонения. |
+| Автофарм | Если хочешь сам выбирать лагеря, отключи автофарм. Для фарма без перелётов достаточно убрать перемещения через Poof. |
+
+Для первого теста оставь якорь выключенным и проверь комбо. Когда появятся три Мипо с учётом главного, включи «Сейв-Пуф» и якорь. Проверь по панели, кто остаётся на базе, прежде чем отправлять остальных в бой.
+
+</details>
 
 ### Возможности
 
@@ -104,6 +123,42 @@
 
 </details>
 
+## Replay
+
+**Как Мипо выжил · How Meepo survived**  
+Лобби с пятью ботами · Five-bot lobby · MeepoTrace `9181986040`
+
+| 01:14 · Dig | 01:23 · Poof |
+|:---:|:---:|
+| ![Dig starts at 986 HP and ends at 3332](docs/dig.gif) | ![Poof starts at 880 HP and completes at 718](docs/poof.gif) |
+| **986 → 3 332 HP** · 4,00 с | **880 → 718 HP** · 0,80 с |
+
+После Dig Мипо ещё **5,47 с** оставался в бою. За это время здоровье снова упало до 880. Во время Poof он потерял ещё 162 HP и оказался у фонтана. Слева показаны значения в момент события, снизу — запись игровой панели. Последний кадр у фонтана снят позже.
+
+Meepo stayed in the fight for **5.47 s** after Dig ended. His health fell to 880, then dropped another 162 during Poof. He reached the fountain with 718 HP. The left panel shows event snapshots, while the bottom HUD follows the recording. The final fountain shot comes from later in the session.
+
+<details>
+<summary>Как выбирается сейв · How the script evaluates a rescue</summary>
+
+```mermaid
+flowchart TD
+  A["Угроза / Threat"] --> B["HP · контроль / disables · прогноз / forecast"]
+  B --> C["Безопасная цель и время на каст? / Safe target and time to cast?"]
+  B --> D["Нужна срочная защита? / Immediate danger?"]
+  B --> E["Есть свободный спасатель рядом? / Free helper nearby?"]
+  C --> P["Poof · якорь или союзник / anchor or ally"]
+  D --> G["Dig · если доступен / if available"]
+  E --> S["Shard · подбор / pickup"]
+```
+
+Это три проверки, а не фиксированная очередь. Оглушение, доступность способностей и прогноз урона меняют выбор. Числа из боя выше относятся только к этому эпизоду.
+
+These are three checks, with no fixed cast order. Disables, ability availability and predicted damage affect the decision. The HP values above are specific to this fight.
+
+[Окно для Poof / Poof timing](OpenAI%20Five%20Meepo.lua#L7243) · [Выбор действия / Rescue logic](OpenAI%20Five%20Meepo.lua#L8321)
+
+</details>
+
 ## HUD
 
 | Готовы · Ready | Якорь · Anchor | Контроль · Disabled |
@@ -130,6 +185,19 @@ Jump to **01:00** for the five-bot fight, **01:14** for Dig or **01:23** for Poo
 2. Disable **Meepo by rayM** under **Scripts → List → Cloud scripts**. Reload Umbrella scripts.
 3. Open **Heroes → Hero List → Meepo → Main Settings**, enable the script and assign **Combo key**.
 4. Try focusing an enemy and moving one clone manually in a test lobby. To try the fountain anchor, enable it and watch the [HUD](#hud) for the anchor status.
+
+<details>
+<summary>Compatibility and setup tips</summary>
+
+| Module | What to check |
+|---|---|
+| Meepo by rayM | Switch it off in Cloud scripts. Keep one local copy. |
+| Safeguard | If both dodgers are active, enable Coordinate with Umbrella. OpenAI Five handles Dig and selected dodge rules. |
+| Auto Farm | Turn it off to pick camps manually. To keep farming on foot, disable only Poof travel between camps. |
+
+For a first test, leave the anchor off and try the combo. Once you have three Meepos including the main hero, enable Save Poof and Fountain anchor. Check the HUD to see who stays home before you send the others into a fight.
+
+</details>
 
 ### Features
 
@@ -199,9 +267,16 @@ Yes. Disable Poof travel under auto-farm. Combat and rescue settings are separat
 
 </details>
 
+### Updates
+
+| Версия / Version | Изменения / Changes |
+|---|---|
+| **v1.0.1** | Панель клонов учитывает статистику и мини-карту. · The clone panel leaves space for stats and the minimap. |
+| **v1.0.0** | Обновления с GitHub и карточка версии. · GitHub updates and in-game release notes. |
+
 ### Roadmap
 
-[Обсудить приоритеты · Suggest priorities](https://github.com/Tambov68/openai-five-meepo/issues)<br>
+[Обсудить приоритеты · Suggest priorities](https://github.com/Tambov68/openai-five-meepo/issues/new?template=feature_request.yml)<br>
 Идеи для следующих проверок · Suggested test cases
 
 - Потеря Blink во время Poof · Blink interrupted during Poof
