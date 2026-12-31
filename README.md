@@ -1,17 +1,13 @@
 <div align="center">
+  <img src="https://raw.githubusercontent.com/Tambov68/Tambov68/main/meepo-king.png" width="100%" alt="Meepo · kingpornhub">
   <h1>OpenAI Five Meepo</h1>
-  <p><strong>Built with care for every Meepo.</strong><br>
-  Combat automation and clone coordination for Umbrella · Dota 2.</p>
+  <p>Independent Meepo project for Dota 2. Unaffiliated with OpenAI.</p>
   <p>
-    <a href="https://github.com/Tambov68/openai-five-meepo/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/Tambov68/openai-five-meepo?style=for-the-badge&amp;color=6658d3"></a>
-    <img alt="Lua 5.4" src="https://img.shields.io/badge/Lua-5.4-2C2D72?style=for-the-badge&amp;logo=lua&amp;logoColor=white">
-    <img alt="Umbrella · Dota 2" src="https://img.shields.io/badge/Umbrella-Dota%202-7C4DFF?style=for-the-badge">
-    <img alt="GitHub auto-updates" src="https://img.shields.io/badge/updates-GitHub-1F883D?style=for-the-badge&amp;logo=github&amp;logoColor=white">
+    <img alt="Dota 2 Umbrella" src="https://img.shields.io/badge/Dota%202-Umbrella-52D7FF?style=flat-square&amp;labelColor=111B2B">
+    <img alt="Lua 5.4" src="https://img.shields.io/badge/Lua-5.4-FF9D20?style=flat-square&amp;labelColor=111B2B">
   </p>
-  <p><a href="#english">English</a> · <a href="#русский">Русский</a> · <a href="https://github.com/Tambov68/openai-five-meepo/releases/latest">Latest release</a></p>
+  <p><a href="https://github.com/Tambov68">kingpornhub</a> &nbsp;·&nbsp; <a href="#english">English</a> &nbsp;·&nbsp; <a href="#русский">Русский</a> &nbsp;·&nbsp; <a href="https://github.com/Tambov68/openai-five-meepo/releases">Releases</a></p>
 </div>
-
----
 
 ## Download / Скачать
 
