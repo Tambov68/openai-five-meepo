@@ -13,10 +13,14 @@ Lua script for **Umbrella (Dota 2)** that automates Meepo combat and clone coord
 
 ## Installation / Установка
 
+### English
+
 1. Download `OpenAI Five Meepo.lua` and keep that exact filename so the updater can locate the installed script.
 2. Put the file in Umbrella's `scripts` directory.
 3. Reload Umbrella scripts.
 4. Open **Heroes → Hero List → Meepo → Main Settings**, enable the script, then configure its menu and hotkeys.
+
+### Русский
 
 1. Скачай `OpenAI Five Meepo.lua`, не меняя имя файла: оно нужно встроенному обновлятору.
 2. Помести файл в папку `scripts` Umbrella.
