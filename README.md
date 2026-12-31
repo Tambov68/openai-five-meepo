@@ -1,105 +1,202 @@
 <div align="center">
-  <img src="https://raw.githubusercontent.com/Tambov68/Tambov68/main/meepo-king.png" width="100%" alt="Meepo · kingpornhub">
-  <h1>OpenAI Five Meepo</h1>
-  <p>Independent Meepo project for Dota 2. Unaffiliated with OpenAI.</p>
+  <img src="docs/cover.jpg" width="100%" alt="OpenAI Five Meepo · Umbrella · Lua 5.4">
+  <p><strong><a href="#русский">Русский</a>　·　<a href="#english">English</a>　·　<a href="#hud">HUD</a>　·　<a href="https://github.com/Tambov68/openai-five-meepo/releases">Releases</a>　·　<a href="https://github.com/Tambov68/openai-five-meepo/issues/new/choose">Bug report</a></strong></p>
   <p>
-    <img alt="Dota 2 Umbrella" src="https://img.shields.io/badge/Dota%202-Umbrella-52D7FF?style=flat-square&amp;labelColor=111B2B">
-    <img alt="Lua 5.4" src="https://img.shields.io/badge/Lua-5.4-FF9D20?style=flat-square&amp;labelColor=111B2B">
+    <a href="https://github.com/Tambov68/openai-five-meepo/releases/latest"><img alt="Release" src="https://img.shields.io/github/v/release/Tambov68/openai-five-meepo?style=flat-square&amp;labelColor=111B2B&amp;color=55D7FF&amp;label=Release"></a>
+    <a href="https://github.com/Tambov68/openai-five-meepo/releases"><img alt="Release assets" src="https://img.shields.io/github/downloads/Tambov68/openai-five-meepo/total?style=flat-square&amp;labelColor=111B2B&amp;color=F7BD59&amp;label=Release%20downloads"></a>
+    <a href="https://github.com/Tambov68/openai-five-meepo/commits/main"><img alt="Last commit" src="https://img.shields.io/github/last-commit/Tambov68/openai-five-meepo?style=flat-square&amp;labelColor=111B2B&amp;color=55D7FF&amp;label=Last%20commit"></a>
+    <a href="https://github.com/Tambov68/openai-five-meepo/stargazers"><img alt="Stars" src="https://img.shields.io/github/stars/Tambov68/openai-five-meepo?style=flat-square&amp;labelColor=111B2B&amp;color=F7BD59&amp;label=Stars"></a>
   </p>
-  <p><a href="https://github.com/Tambov68">kingpornhub</a> &nbsp;·&nbsp; <a href="#english">English</a> &nbsp;·&nbsp; <a href="#русский">Русский</a> &nbsp;·&nbsp; <a href="https://github.com/Tambov68/openai-five-meepo/releases">Releases</a></p>
+  <p><a href="https://raw.githubusercontent.com/Tambov68/openai-five-meepo/main/OpenAI%20Five%20Meepo.lua"><img alt="Download / Скачать Lua" src="https://img.shields.io/badge/Download%20%2F%20%D0%A1%D0%BA%D0%B0%D1%87%D0%B0%D1%82%D1%8C-OpenAI%20Five%20Meepo.lua-55D7FF?style=for-the-badge&amp;labelColor=111B2B"></a></p>
+  <sub>Independent project by <a href="https://github.com/Tambov68">kingpornhub</a> · Unaffiliated with OpenAI · <a href="version.txt">Version</a> · <a href="changelog.txt">Changelog</a></sub>
 </div>
 
-## Download / Скачать
+> [!IMPORTANT]
+> **Отключи штатный Meepo от rayM** в **Скрипты → Список → Cloud scripts**. Два скрипта могут отдавать противоречивые приказы одним и тем же клонам. Safeguard настраивается отдельно.
+>
+> **Turn off Meepo by rayM** under **Scripts → List → Cloud scripts** to avoid conflicting orders. Safeguard is a separate setting.
 
-| Resource / Материал | English | Русский |
-|:--|:--|:--|
-| **Script / Скрипт** | [Download latest](https://raw.githubusercontent.com/Tambov68/openai-five-meepo/main/OpenAI%20Five%20Meepo.lua) | [Скачать актуальную версию](https://raw.githubusercontent.com/Tambov68/openai-five-meepo/main/OpenAI%20Five%20Meepo.lua) |
-| **Release / Релиз** | [Latest release](https://github.com/Tambov68/openai-five-meepo/releases/latest) | [Последний релиз](https://github.com/Tambov68/openai-five-meepo/releases/latest) |
-| **Version / Версия** | [Current version](https://github.com/Tambov68/openai-five-meepo/blob/main/version.txt) | [Текущая версия](https://github.com/Tambov68/openai-five-meepo/blob/main/version.txt) |
-| **Changelog / Изменения** | [View changelog](https://github.com/Tambov68/openai-five-meepo/blob/main/changelog.txt) | [История изменений](https://github.com/Tambov68/openai-five-meepo/blob/main/changelog.txt) |
-
----
-
-## English
-
-**OpenAI Five Meepo** is a Lua 5.4 script for Dota 2 on Umbrella. Hold the combo key to focus the enemy under your cursor. Give one Meepo a manual order to briefly take him out of the combo while the others keep fighting.
-
-### How it works in a fight
-
-- **Blink and Poof.** With pre-Blink Poof enabled, clones start casting toward the Meepo carrying Blink. If damage disables Blink, the script cancels those casts.
-- **Earthbind chains.** The script tracks nets in flight and the remaining disable time. Smart Combo checks the landing area and can hold a clone back for the next net or an escape.
-- **Fountain anchor.** Keep one clone at the fountain as a Poof destination. During fights, the script rotates wounded or low-mana clones through the fountain.
-- **Rescue options.** Set separate health thresholds for Dig, Shard pickup and Poof. Choose whether rescue Poof covers the main hero, clones or everyone. A sudden health drop can trigger an earlier cast. Fling can throw a rescued Meepo to safety.
-- **Dodging.** Spread nearby Meepos against threats like Chain Frost and Cursed Crown. With Umbrella coordination enabled, OpenAI Five handles Dig and the dodge rules you select.
-
-### Controls, farming and diagnostics
-
-- **Hotkeys.** Gather around a selected Meepo, Poof in place or converge on the Meepo closest to your cursor. Aim Earthbind at one point or spread nets in eight directions.
-- **Auto-farm.** Use Poof between camps, avoid recently attacked areas and enable emergency rescues for farming clones. Farm travel has its own switch.
-- **HUD and logs.** Check each Meepo’s net, Poof and latest combo decision. Enable rescue logging to review anchor changes, dodges, Dig casts and recent orders, disables and health changes around a death in `debug.log`.
-
-### Installation
-
-> **Keep the exact filename:** <code>OpenAI Five Meepo.lua</code>. The updater uses it to find the installed script.
-
-1. Download the script from the link above.
-2. Place it in Umbrella's <code>scripts</code> directory.
-3. Reload Umbrella scripts.
-4. Open **Heroes → Hero List → Meepo → Main Settings**, enable the script, then configure its menu and hotkeys.
-
-### Built-in updater
-
-Choose a mode in **Main Settings → Auto Update**.
-
-| Mode | What it does |
-|:--|:--|
-| **Ask** (default) | Shows an update card in the main menu; during a match, sends a notification instead. |
-| **Auto** | Downloads and installs updates, validates the script, and keeps a <code>.backup</code> copy. Reload is deferred until the main menu. |
-| **Off** | Disables background checks. The **Check / Update** button remains available for manual checks. |
-
-With **Ask** or **Auto** selected, checks run shortly after startup and then about every 30 minutes. Use **What's New** to open the changelog.
-
----
+<p align="center"><img src="docs/cloud.png" width="629" alt="Cloud scripts · Meepo by rayM · Off"></p>
 
 ## Русский
 
-**OpenAI Five Meepo** — скрипт на Lua 5.4 для Dota 2 под Umbrella. Зажми клавишу комбо, чтобы сфокусировать Мипо на враге под курсором. Если одного клона нужно отвести, дай ему приказ вручную. Он ненадолго выйдет из комбо, а остальные продолжат бой.
+**OpenAI Five Meepo** координирует Мипо в Dota 2 через Umbrella. Удерживай клавишу комбо над врагом. Если нужно отвести одного клона, дай ему ручной приказ. Остальные продолжат бой.
 
-### Как Мипо действуют в драке
+### Быстрый старт
 
-- **Blink и Poof.** С настройкой «Пуф перед блинком» клоны начинают Poof к Мипо с готовым Blink ещё до прыжка. Если входящий урон сбивает Blink, скрипт отменяет начатые Poof.
-- **Сетки по очереди.** Скрипт учитывает, летит ли уже сетка и сколько времени противник ещё будет под контролем. «Умное комбо» проверяет место приземления и по возможности оставляет клона для следующей сетки или отхода.
-- **Якорь на фонтане.** Один клон остаётся на базе, чтобы у остальных была точка для спасения через Poof. Во время боя скрипт меняет клонов местами через фонтан, отправляя на восстановление раненых и тех, у кого заканчивается мана.
-- **Спасение.** Для Dig, подбора через Shard и Poof можно задать разные пороги здоровья. Сейв через Poof настраивается отдельно для главного, клонов или всех сразу. При резкой потере здоровья скрипт может начать Poof раньше. После подбора Fling позволяет бросить Мипо в безопасную точку.
-- **Уклонение.** При угрозе Chain Frost или Cursed Crown скрипт разводит соседних Мипо в стороны. Если включить «Согласовать с Umbrella», OpenAI Five берёт на себя Dig и выбранные правила уклонения.
+1. [Скачай Lua-файл](https://raw.githubusercontent.com/Tambov68/openai-five-meepo/main/OpenAI%20Five%20Meepo.lua) и сохрани его в папке `scripts` Umbrella под именем **`OpenAI Five Meepo.lua`**. Если браузер открыл код, нажми **Ctrl + S**. Проверь пробелы и расширение файла.
+2. Убедись, что облачный Meepo от rayM выключен. Перезагрузи скрипты Umbrella.
+3. Открой **Heroes → Hero List → Meepo → Main Settings**, включи скрипт и назначь **Клавишу комбо**.
+4. В тестовом лобби проверь захват цели и ручной отвод одного клона. Для проверки якоря включи **«Якорь»** и дождись статуса **«Якорь на фонтане»** на панели.
 
-### Управление, фарм и диагностика
+[Возможности](#возможности) · [Клавиши](#клавиши) · [Вопросы](#вопросы) · [Сообщить об ошибке](https://github.com/Tambov68/openai-five-meepo/issues/new/choose)
 
-- **Горячие клавиши.** Собери группу у выбранного Мипо, используй Poof на месте или переместись к ближайшему к курсору Мипо. Earthbind можно бросить в точку или раскинуть сетки в восьми направлениях.
-- **Автофарм.** Клоны могут перемещаться между лагерями через Poof и обходить места недавних нападений. Для них можно включить аварийное спасение. Перемещения на фарме отключаются отдельно от Poof в комбо и сейвах.
-- **HUD и журнал.** Панель показывает сетку, Poof и последние решения комбо по каждому Мипо. Если включить диагностику спасений, в `debug.log` попадут смены якоря, уклонения и применения Dig. При гибели журнал сохранит недавние приказы, эффекты контроля и изменения здоровья.
+### Возможности
 
-### Установка
+| Ситуация | Что делает скрипт |
+|---|---|
+| Прыжок с Blink | Клоны могут начать Poof заранее. Если урон сбивает Blink, скрипт отменяет начатые Poof. |
+| Цель под контролем | Учитывает летящую сетку и оставшееся время контроля. «Умное комбо» может оставить клона для следующей сетки или отхода. |
+| Клон ранен или без маны | Якорь даёт точку для Poof на фонтан. Ротация позволяет отправить ослабленного клона на восстановление. |
+| Резкая потеря HP | Сейв через Poof может начаться раньше порога. У Dig, подбора через Shard и Poof свои пороги. Fling позволяет бросить подобранного Мипо в безопасную точку. |
+| Опасность для группы | Разводит соседних Мипо при Chain Frost и Cursed Crown. При согласовании с Umbrella берёт на себя Dig и выбранные правила уклонения. |
+| Фарм и линия | На фарме клоны могут менять лагеря через Poof и обходить места недавних нападений. Для крипблока веди выбранного клона курсором, удерживая клавишу. |
+| Разбор смерти | Панель показывает решения по сеткам и Poof. Диагностика спасений пишет в `debug.log` смены якоря, уклонения, Dig и недавние приказы, контроль и изменения HP при гибели. |
 
-> **Не меняй имя файла:** <code>OpenAI Five Meepo.lua</code>. Оно нужно обновлятору, чтобы найти установленный скрипт.
+**Для первого запуска** оставь «Умное комбо», «Сейв-Пуф» и «Согласовать с Umbrella» включёнными. Якорь по умолчанию выключен. Включай его, когда готов оставить одного клона на базе.
 
-1. Скачай скрипт по ссылке выше.
-2. Помести его в папку <code>scripts</code> Umbrella.
-3. Перезагрузи скрипты Umbrella.
-4. Открой **Heroes → Hero List → Meepo → Main Settings**, включи скрипт и настрой меню с клавишами.
+### Клавиши
 
-### Автообновление
+<details>
+<summary>Все 13 команд · по умолчанию клавиши не назначены</summary>
+
+| В меню | Действие |
+|---|---|
+| Клавиша комбо | Удерживай над врагом |
+| Пуф к цели | Собрать группу у выбранного или главного Мипо |
+| Пуф на месте | Применить Poof на месте |
+| Пуф в курсор | Переместиться к ближайшему к курсору Мипо |
+| Сетка в курсор | Бросить сетку в точку |
+| Сетка вокруг | Покрыть восемь направлений |
+| Мин. HP | Только выделить Мипо с наименьшим процентом HP |
+| Пуф к слабому | Отправить свободных Мипо к самому раненому клону |
+| Пуф к якорю | Отправить свободных Мипо к якорю |
+| Стоп Poof | Остановить все начатые Poof |
+| Свободные | Исключить занятых кастом, спасением и якоря |
+| Все домой | Свободные Мипо используют Poof к якорю или ТП домой |
+| Клавиша автофарма | Управлять автофармом |
+
+</details>
+
+### Вопросы
+
+<details>
+<summary>Автообновление и резервная копия</summary>
 
 Режим выбирается в **Main Settings → Auto Update**.
 
 | Режим | Что делает |
 |:--|:--|
-| **Спрашивать** (по умолчанию) | Показывает карточку обновления в главном меню; во время матча выводит уведомление. |
+| **Спрашивать** (по умолчанию) | Показывает карточку обновления в главном меню. Во время матча выводит уведомление. |
 | **Авто** | Скачивает и устанавливает обновление, проверяет скрипт и сохраняет копию <code>.backup</code>. Перезагрузка откладывается до главного меню. |
 | **Выкл** | Отключает фоновые проверки. Кнопка **Проверить / Обновить** остаётся доступной для ручной проверки. |
 
 В режимах **Спрашивать** и **Авто** первая проверка проходит вскоре после запуска скрипта, затем — примерно раз в 30 минут. Пункт **What's New / Что нового** открывает историю изменений.
 
----
+</details>
 
-<p align="center"><sub>OpenAI Five Meepo · Umbrella · Dota 2</sub></p>
+<details>
+<summary>Почему комбо не запускается или клон прерывает атаку?</summary>
+
+Проверь, что клавиша назначена, курсор над противником, а облачный Meepo отключён. Ручной приказ временно выводит клона из комбо. Проверь его статус на панели.
+
+</details>
+
+<details>
+<summary>Как убрать перелёты между лагерями и сохранить сейвы?</summary>
+
+Отключи «Перемещения через Poof на фарме». У комбо и спасений отдельные настройки. Если нужно ограничить только спасения, выбери, кого спасать через Poof.
+
+</details>
+
+## HUD
+
+| Готовы · Ready | Якорь · Anchor | Контроль · Disabled |
+|:---:|:---:|:---:|
+| ![Five ready](docs/ready.png) | ![№ 1 attacks, № 2 anchors](docs/anchor.png) | ![№ 5 disabled at 47% HP](docs/hud.png) |
+
+**Пример комбо · Combo example**<br>
+Схема одного варианта с ранним Poof. Порядок и интервалы зависят от ситуации.<br>
+Illustration of pre-Blink Poof. The sequence and timing vary in play.
+
+![Clones start Poof, the main Meepo blinks, clones arrive, then Earthbind](docs/combo.gif)
+
+## English
+
+**OpenAI Five Meepo** coordinates Meepo and his clones in Dota 2 on Umbrella. Hold the combo key over an enemy. Give one clone a manual order to pull him out of the combo briefly while the others keep fighting.
+
+### Quick start
+
+1. [Download the script](https://raw.githubusercontent.com/Tambov68/openai-five-meepo/main/OpenAI%20Five%20Meepo.lua) into Umbrella’s `scripts` folder. Save it as **`OpenAI Five Meepo.lua`** with spaces. If your browser displays code, use **Ctrl + S**.
+2. Disable **Meepo by rayM** under **Scripts → List → Cloud scripts**. Reload Umbrella scripts.
+3. Open **Heroes → Hero List → Meepo → Main Settings**, enable the script and assign **Combo key**.
+4. Try focusing an enemy and moving one clone manually in a test lobby. To try the fountain anchor, enable it and watch the [HUD](#hud) for the anchor status.
+
+### Features
+
+| Situation | What happens |
+|---|---|
+| Blink initiation | Clones can start Poof before Blink. If damage disables Blink, the script cancels those casts. |
+| Enemy already disabled | Earthbind accounts for nets in flight and remaining control time. Smart Combo can reserve a clone for another net or an escape. |
+| Low health or mana | A fountain anchor gives clones a Poof destination. Wounded or low-mana clones can rotate home. |
+| Burst damage | Rescue Poof can trigger early. Dig, Shard pickup and Poof have separate thresholds. Fling can throw a rescued Meepo to safety. |
+| Chain Frost or Cursed Crown | Nearby Meepos spread out. With Umbrella coordination enabled, the script handles Dig and selected dodge rules. |
+| Farming and lanes | Clones can Poof between camps and avoid recent attack sites. Hold the creep block key and guide a selected clone with your cursor. |
+| Reviewing a death | The HUD shows net and Poof decisions. Rescue logging records anchor changes, dodges, Dig casts and recent orders, disables and HP changes in `debug.log`. |
+
+**First run** · Keep Smart Combo, Save Poof and Coordinate with Umbrella enabled. Fountain anchor starts off. Enable it when you can spare one clone at base.
+
+### Hotkeys
+
+<details>
+<summary>All 13 actions · no keys assigned by default</summary>
+
+| Menu label | Action |
+|---|---|
+| Combo key | Hold over an enemy |
+| Poof to selected | Gather at the selected or main Meepo |
+| Poof on self | Cast in place |
+| Poof to cursor | Go to the Meepo closest to the cursor |
+| Earthbind to cursor | Aim at the cursor |
+| Earthbind spread | Cover eight directions |
+| Lowest HP | Select only, no orders |
+| Poof to weakest | Send free Meepos to the weakest clone |
+| Poof to anchor | Send free Meepos to the anchor |
+| Cancel Poofs | Stop all active Poof casts |
+| Select free | Skip casters, rescuers and the anchor |
+| All to fountain | Poof to anchor or TP home |
+| Auto Farm hotkey | Control auto-farm |
+
+</details>
+
+### FAQ
+
+<details>
+<summary>Updates and backups</summary>
+
+Choose a mode in **Main Settings → Auto Update**.
+
+| Mode | What it does |
+|:--|:--|
+| **Ask** (default) | Shows an update card in the main menu. During a match, sends a notification instead. |
+| **Auto** | Downloads and installs updates, validates the script, and keeps a <code>.backup</code> copy. Reload is deferred until the main menu. |
+| **Off** | Disables background checks. The **Check / Update** button remains available for manual checks. |
+
+With **Ask** or **Auto** selected, checks run shortly after startup and then about every 30 minutes. Use **What's New** to open the changelog.
+
+</details>
+
+<details>
+<summary>Why does a clone stop attacking or ignore the combo?</summary>
+
+Check your combo binding, hover an enemy and make sure the cloud Meepo script is off. Manual orders briefly remove that clone from the combo. Check its HUD status.
+
+</details>
+
+<details>
+<summary>Can I disable Poof between camps and keep rescue Poof?</summary>
+
+Yes. Disable Poof travel under auto-farm. Combat and rescue settings are separate. You can also limit rescue Poof to clones or to the main hero.
+
+</details>
+
+### Roadmap
+
+[Обсудить приоритеты · Suggest priorities](https://github.com/Tambov68/openai-five-meepo/issues)<br>
+Идеи для следующих проверок · Suggested test cases
+
+- Потеря Blink во время Poof · Blink interrupted during Poof
+- Смена якоря при низкой мане · Low-mana anchor rotation
+- Одновременная угроза нескольким клонам · Multiple clones in danger
+
+[↑ Русский](#русский) · [↑ English](#english) · [Release history](https://github.com/Tambov68/openai-five-meepo/releases)

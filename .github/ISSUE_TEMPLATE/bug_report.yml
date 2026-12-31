@@ -1,0 +1,49 @@
+name: "Ошибка / Bug report"
+description: "Проблема с Meepo, HUD или обновлением / Report a Meepo, HUD or updater problem"
+title: "[Bug] "
+body:
+  - type: input
+    id: version
+    attributes:
+      label: "Версия скрипта / Script version"
+      placeholder: "v1.0.0"
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: "Раздел / Area"
+      options:
+        - "Комбо / Combo"
+        - "Якорь и спасение / Anchor and rescue"
+        - "Уклонение / Dodge"
+        - "Автофарм / Auto-farm"
+        - "HUD"
+        - "Установка и обновление / Installation and updates"
+        - "Другое / Other"
+  - type: dropdown
+    id: cloud
+    attributes:
+      label: "Cloud scripts → Meepo (rayM)"
+      options:
+        - "Выключен / Off"
+        - "Включён / On"
+        - "Не знаю / Unsure"
+  - type: textarea
+    id: steps
+    attributes:
+      label: "Как повторить / Steps to reproduce"
+      description: "Укажи режим, настройки, время и номер клона, если применимо. Include mode, settings, time and clone number if relevant."
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: "Что ожидалось и что произошло / Expected and actual results"
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: "Скриншот или фрагмент debug.log / Screenshot or log excerpt"
+      description: "Это публичная форма. Удали имена, пути, ключи и личные данные. This is public. Remove names, local paths, keys and private data."
