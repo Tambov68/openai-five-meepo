@@ -1,0 +1,36 @@
+OPENAI FIVE MEEPO  |  v1.0.1  |  UMBRELLA
+https://github.com/Tambov68/openai-five-meepo/releases/latest
+
+EN  /  SETUP
+Set these options manually. Keep only one OpenAI Five Meepo.lua
+in the Umbrella scripts folder. Disable Meepo by rayM under Cloud scripts.
+Enable OpenAI Five Meepo under Local scripts. Reload scripts.
+Heroes > Hero List > Meepo > Main Settings > Enable.
+00:00  Install     One local script, cloud Meepo OFF
+00:10  Main        Combo key = V. Hold over an enemy hero.
+00:20  Save        Fountain anchor ON. Needs Save Poof and 3+ Meepos total.
+00:30  Save        Auto Dig ON, Save Poof ON. Check ability availability.
+       Hotkeys     All to fountain = G. Free units try Poof or TP.
+00:40  Save        Dodge spells ON. In its gear menu, enable Defensive Blink
+                   and Coordinate with Umbrella. Check Safeguard separately.
+00:50  Farm        Auto Farm ON. F6 toggles farming outside combo.
+01:00  Lobby       Five bots. Dig at 01:14, Poof at 01:23.
+The example keys are unbound by default. Check for conflicts in a private lobby.
+
+RU  /  НАСТРОЙКА
+Настрой вручную. Оставь только один OpenAI Five Meepo.lua в папке scripts.
+В Cloud scripts отключи Meepo от rayM. В Local scripts включи OpenAI Five
+Meepo и перезагрузи скрипты. Открой Герои > Список героев > Meepo > Основные
+настройки. Включи скрипт и проверь, свободны ли клавиши.
+
+V    Удерживай над врагом для комбо. Ручной приказ временно выводит
+     конкретного Мипо из комбо.
+G    Все на фонтан. Свободные Мипо попробуют вернуться через Poof или ТП.
+F6   Включить или выключить автофарм. Вне комбо клоны ищут безопасные лагеря.
+
+Спасение — включи Авто-Dig, Сейв-Пуф и якорь на фонтане.
+Якорю нужны минимум три Мипо вместе с главным. Номер клона может меняться.
+Уклонение — включи уклонение от способностей. В шестерёнке включи
+«Защитный Blink» и «Согласовать с Umbrella». Проверь Safeguard отдельно.
+Автофарм — включи и задай F6. По умолчанию все три клавиши пустые.
+Сначала проверь настройки в закрытом лобби.

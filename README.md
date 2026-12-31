@@ -8,6 +8,7 @@
     <a href="https://github.com/Tambov68/openai-five-meepo/stargazers"><img alt="Stars" src="https://img.shields.io/github/stars/Tambov68/openai-five-meepo?style=flat-square&amp;labelColor=111B2B&amp;color=F7BD59&amp;label=Stars"></a>
   </p>
   <p><a href="https://raw.githubusercontent.com/Tambov68/openai-five-meepo/main/OpenAI%20Five%20Meepo.lua"><img alt="Download / Скачать Lua" src="https://img.shields.io/badge/Download%20%2F%20%D0%A1%D0%BA%D0%B0%D1%87%D0%B0%D1%82%D1%8C-OpenAI%20Five%20Meepo.lua-55D7FF?style=for-the-badge&amp;labelColor=111B2B"></a></p>
+  <p><strong><a href="https://raw.githubusercontent.com/Tambov68/openai-five-meepo/main/docs/Meepo-Quickstart-Discord.mp4">▶ Видео / Video · 1:30</a>　·　<a href="docs/Meepo-Settings.txt">⚙ Настройки / Settings · RU + EN</a></strong></p>
   <sub>Independent project by <a href="https://github.com/Tambov68">kingpornhub</a> · Unaffiliated with OpenAI · <a href="version.txt">Version</a> · <a href="changelog.txt">Changelog</a></sub>
 </div>
 
@@ -23,6 +24,10 @@
 **OpenAI Five Meepo** координирует Мипо в Dota 2 через Umbrella. Удерживай клавишу комбо над врагом. Если нужно отвести одного клона, дай ему ручной приказ. Остальные продолжат бой.
 
 ### Быстрый старт
+
+[Видеоинструкция на английском](<https://raw.githubusercontent.com/Tambov68/openai-five-meepo/main/docs/Meepo-Quickstart-Discord.mp4>) · [Скачать настройки на русском и английском](<https://raw.githubusercontent.com/Tambov68/openai-five-meepo/main/docs/Meepo-Settings.txt>)
+
+С **01:00** смотри бой против пяти ботов, с **01:14** — Dig, с **01:23** — Poof. В файле — инструкция для ручной настройки. Клавиши из видео нужно назначить самостоятельно. **V** — удерживать для комбо, **G** — всем на фонтан, **F6** — включить или выключить автофарм.
 
 1. [Скачай Lua-файл](https://raw.githubusercontent.com/Tambov68/openai-five-meepo/main/OpenAI%20Five%20Meepo.lua) и сохрани его в папке `scripts` Umbrella под именем **`OpenAI Five Meepo.lua`**. Если браузер открыл код, нажми **Ctrl + S**. Проверь пробелы и расширение файла.
 2. Убедись, что облачный Meepo от rayM выключен. Перезагрузи скрипты Umbrella.
@@ -116,6 +121,10 @@ Illustration of pre-Blink Poof. The sequence and timing vary in play.
 **OpenAI Five Meepo** coordinates Meepo and his clones in Dota 2 on Umbrella. Hold the combo key over an enemy. Give one clone a manual order to pull him out of the combo briefly while the others keep fighting.
 
 ### Quick start
+
+[Watch the 90-second guide](<https://raw.githubusercontent.com/Tambov68/openai-five-meepo/main/docs/Meepo-Quickstart-Discord.mp4>) · [Download recommended settings (EN/RU)](<https://raw.githubusercontent.com/Tambov68/openai-five-meepo/main/docs/Meepo-Settings.txt>)
+
+Jump to **01:00** for the five-bot fight, **01:14** for Dig or **01:23** for Poof. Follow the text guide to assign the suggested keys manually. Hold **V** for combo, press **G** to send all Meepos home and tap **F6** to toggle Auto Farm.
 
 1. [Download the script](https://raw.githubusercontent.com/Tambov68/openai-five-meepo/main/OpenAI%20Five%20Meepo.lua) into Umbrella’s `scripts` folder. Save it as **`OpenAI Five Meepo.lua`** with spaces. If your browser displays code, use **Ctrl + S**.
 2. Disable **Meepo by rayM** under **Scripts → List → Cloud scripts**. Reload Umbrella scripts.
