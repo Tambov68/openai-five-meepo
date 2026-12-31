@@ -22,15 +22,21 @@
 
 ## English
 
-**OpenAI Five Meepo** is a Lua 5.4 script for Umbrella (Dota 2), thoughtfully built around what makes Meepo special: combo control, clone coordination, useful automation, and a configurable HUD.
+**OpenAI Five Meepo** is a Lua 5.4 script for Dota 2 on Umbrella. Hold the combo key to focus the enemy under your cursor. Give one Meepo a manual order to briefly take him out of the combo while the others keep fighting.
 
-### What it includes
+### How it works in a fight
 
-- **Combat and clones** — combo controls and Meepo clone coordination.
-- **Spell hotkeys** — Poof and Earthbind.
-- **Farming** — auto-farm routines.
-- **Safety** — rescue and safety logic.
-- **HUD** — configurable on-screen panels.
+- **Blink and Poof.** With pre-Blink Poof enabled, clones start casting toward the Meepo carrying Blink. If damage disables Blink, the script cancels those casts.
+- **Earthbind chains.** The script tracks nets in flight and the remaining disable time. Smart Combo checks the landing area and can hold a clone back for the next net or an escape.
+- **Fountain anchor.** Keep one clone at the fountain as a Poof destination. During fights, the script rotates wounded or low-mana clones through the fountain.
+- **Rescue options.** Set separate health thresholds for Dig, Shard pickup and Poof. Choose whether rescue Poof covers the main hero, clones or everyone. A sudden health drop can trigger an earlier cast. Fling can throw a rescued Meepo to safety.
+- **Dodging.** Spread nearby Meepos against threats like Chain Frost and Cursed Crown. With Umbrella coordination enabled, OpenAI Five handles Dig and the dodge rules you select.
+
+### Controls, farming and diagnostics
+
+- **Hotkeys.** Gather around a selected Meepo, Poof in place or converge on the Meepo closest to your cursor. Aim Earthbind at one point or spread nets in eight directions.
+- **Auto-farm.** Use Poof between camps, avoid recently attacked areas and enable emergency rescues for farming clones. Farm travel has its own switch.
+- **HUD and logs.** Check each Meepo’s net, Poof and latest combo decision. Enable rescue logging to review anchor changes, dodges, Dig casts and recent orders, disables and health changes around a death in `debug.log`.
 
 ### Installation
 
@@ -57,15 +63,21 @@ With **Ask** or **Auto** selected, checks run shortly after startup and then abo
 
 ## Русский
 
-**OpenAI Five Meepo** — скрипт на Lua 5.4 для Umbrella (Dota 2), продуманный для героя, где важно держать под контролем каждого клона: комбо, координацию, автофарм и защитную логику.
+**OpenAI Five Meepo** — скрипт на Lua 5.4 для Dota 2 под Umbrella. Зажми клавишу комбо, чтобы сфокусировать Мипо на враге под курсором. Если одного клона нужно отвести, дай ему приказ вручную. Он ненадолго выйдет из комбо, а остальные продолжат бой.
 
-### Что внутри
+### Как Мипо действуют в драке
 
-- **Комбо и клоны** — управление комбо и координация Мипо.
-- **Горячие клавиши заклинаний** — Poof и Earthbind.
-- **Фарм** — автоматический фарм.
-- **Безопасность** — логика спасения и выживания.
-- **HUD** — настраиваемые экранные панели.
+- **Blink и Poof.** С настройкой «Пуф перед блинком» клоны начинают Poof к Мипо с готовым Blink ещё до прыжка. Если входящий урон сбивает Blink, скрипт отменяет начатые Poof.
+- **Сетки по очереди.** Скрипт учитывает, летит ли уже сетка и сколько времени противник ещё будет под контролем. «Умное комбо» проверяет место приземления и по возможности оставляет клона для следующей сетки или отхода.
+- **Якорь на фонтане.** Один клон остаётся на базе, чтобы у остальных была точка для спасения через Poof. Во время боя скрипт меняет клонов местами через фонтан, отправляя на восстановление раненых и тех, у кого заканчивается мана.
+- **Спасение.** Для Dig, подбора через Shard и Poof можно задать разные пороги здоровья. Сейв через Poof настраивается отдельно для главного, клонов или всех сразу. При резкой потере здоровья скрипт может начать Poof раньше. После подбора Fling позволяет бросить Мипо в безопасную точку.
+- **Уклонение.** При угрозе Chain Frost или Cursed Crown скрипт разводит соседних Мипо в стороны. Если включить «Согласовать с Umbrella», OpenAI Five берёт на себя Dig и выбранные правила уклонения.
+
+### Управление, фарм и диагностика
+
+- **Горячие клавиши.** Собери группу у выбранного Мипо, используй Poof на месте или переместись к ближайшему к курсору Мипо. Earthbind можно бросить в точку или раскинуть сетки в восьми направлениях.
+- **Автофарм.** Клоны могут перемещаться между лагерями через Poof и обходить места недавних нападений. Для них можно включить аварийное спасение. Перемещения на фарме отключаются отдельно от Poof в комбо и сейвах.
+- **HUD и журнал.** Панель показывает сетку, Poof и последние решения комбо по каждому Мипо. Если включить диагностику спасений, в `debug.log` попадут смены якоря, уклонения и применения Dig. При гибели журнал сохранит недавние приказы, эффекты контроля и изменения здоровья.
 
 ### Установка
 
