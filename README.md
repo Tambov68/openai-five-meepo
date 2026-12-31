@@ -1,7 +1,7 @@
 <div align="center">
   <img src="docs/cover.jpg" width="100%" alt="OpenAI Five Meepo · Umbrella · Lua 5.4">
   <p><strong>5 Meepos. One Mind.</strong></p>
-  <p><strong><a href="#русский">Русский</a>　·　<a href="#english">English</a>　·　<a href="#replay">Dig + Poof</a>　·　<a href="#hud">HUD</a>　·　<a href="https://github.com/Tambov68/openai-five-meepo/releases">Releases</a>　·　<a href="https://github.com/Tambov68/openai-five-meepo/issues/new/choose">Bug report</a></strong></p>
+  <p><strong><a href="#русский">Русский</a>　·　<a href="#english">English</a>　·　<a href="#settings">Меню / Settings</a>　·　<a href="#replay">Dig + Poof</a>　·　<a href="#hud">HUD</a>　·　<a href="https://github.com/Tambov68/openai-five-meepo/releases">Releases</a>　·　<a href="https://github.com/Tambov68/openai-five-meepo/issues/new/choose">Bug report</a></strong></p>
   <p>
     <a href="https://github.com/Tambov68/openai-five-meepo/releases/latest"><img alt="Release" src="https://img.shields.io/github/v/release/Tambov68/openai-five-meepo?style=flat-square&amp;labelColor=111B2B&amp;color=55D7FF&amp;label=Release"></a>
     <a href="https://github.com/Tambov68/openai-five-meepo/releases"><img alt="Release assets" src="https://img.shields.io/github/downloads/Tambov68/openai-five-meepo/total?style=flat-square&amp;labelColor=111B2B&amp;color=F7BD59&amp;label=Release%20downloads"></a>
@@ -30,6 +30,8 @@
 **OpenAI Five Meepo** координирует Мипо в Dota 2 через Umbrella. Удерживай клавишу комбо над врагом. Если нужно отвести одного клона, дай ему ручной приказ. Остальные продолжат бой.
 
 ### Быстрый старт
+
+[Снимки четырёх вкладок](#settings)
 
 [Видеоинструкция на английском](<https://raw.githubusercontent.com/Tambov68/openai-five-meepo/main/docs/Meepo-Quickstart-Discord.mp4>) · [Скачать настройки на русском и английском](<https://raw.githubusercontent.com/Tambov68/openai-five-meepo/main/docs/Meepo-Settings.txt>)
 
@@ -123,6 +125,22 @@
 
 </details>
 
+## Settings
+
+**Вкладки Meepo · Meepo tabs**　**Heroes → Hero List → Meepo**
+
+Снимки из тестового лобби v1.0.1. В этом профиле **V** запускает комбо, **5** переключает автофарм, **F** отправляет к якорю. «Все домой» не назначено. В [инструкции](docs/Meepo-Settings.txt) предложен другой вариант клавиш.
+
+These screenshots show a v1.0.1 lobby profile. **V** starts the combo, **5** toggles farming and **F** triggers Poof to anchor. All to fountain is unbound. The [setup guide](docs/Meepo-Settings.txt) suggests an alternative layout.
+
+| Основные настройки · Main Settings | Save |
+|:---:|:---:|
+| [![Combo, items and updates](docs/settings-main.jpg)](docs/settings-main.jpg) | [![Dig, Shard, Poof, anchor and dodge](docs/settings-save.jpg)](docs/settings-save.jpg) |
+| Комбо, предметы, обновления · Combo, items, updates | Спасение, якорь, уклонение · Saves, anchor, dodge |
+| **Легкая линия · Farm** | **Hotkeys** |
+| [![Auto Farm and clone HUD](docs/settings-farm.jpg)](docs/settings-farm.jpg) | [![Poof to anchor bound to F](docs/settings-hotkeys.jpg)](docs/settings-hotkeys.jpg) |
+| Автофарм выключен, панель включена · Farming off, HUD on | Пуф к якорю и «Все домой» — разные команды · Poof to anchor and All to fountain are separate commands |
+
 ## Replay
 
 **Как Мипо выжил · How Meepo survived**  
@@ -193,6 +211,8 @@ Illustration of pre-Blink Poof. The sequence and timing vary in play.
 **OpenAI Five Meepo** coordinates Meepo and his clones in Dota 2 on Umbrella. Hold the combo key over an enemy. Give one clone a manual order to pull him out of the combo briefly while the others keep fighting.
 
 ### Quick start
+
+[View all four settings tabs](#settings)
 
 [Watch the 90-second guide](<https://raw.githubusercontent.com/Tambov68/openai-five-meepo/main/docs/Meepo-Quickstart-Discord.mp4>) · [Download recommended settings (EN/RU)](<https://raw.githubusercontent.com/Tambov68/openai-five-meepo/main/docs/Meepo-Settings.txt>)
 
