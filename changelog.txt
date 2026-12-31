@@ -1,0 +1,7 @@
+[v1.0.0]
+ru:
+- Добавлено автоматическое обновление из публичного GitHub-репозитория.
+- Добавлена карточка версии с описанием изменений и режимами «Спрашивать / Авто / Выкл».
+en:
+- Added automatic updates from the public GitHub repository.
+- Added a version card with release notes and Ask / Auto / Off modes.
