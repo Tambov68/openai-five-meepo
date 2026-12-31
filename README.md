@@ -165,6 +165,23 @@ These are three checks, with no fixed cast order. Disables, ability availability
 |:---:|:---:|:---:|
 | ![Five ready](docs/ready.png) | ![№ 1 attacks, № 2 anchors](docs/anchor.png) | ![№ 5 disabled at 47% HP](docs/hud.png) |
 
+<details>
+<summary>Как найти якорь в лобби · Finding the anchor in a lobby</summary>
+
+<img align="left" width="165" src="docs/hud-live.jpg" alt="Meepo 3 marked Якорь in the live lobby HUD">
+
+**Какой клон остался на базе?** В видео это № 2, а на снимке из другого момента — № 3. Ищи голубую подпись **«Якорь»** рядом с портретом. Строка **«Якорь на фонтане»** под кнопками подтверждает, что он уже на базе.
+
+Номер может меняться. Перед боем проверь статус, особенно после ротации раненого клона. Готовность Poof у того, кого нужно спасти, проверяй отдельно.
+
+**Which clone stayed home?** In the video it was #2. In this lobby screenshot it is #3. Look for the blue **Якорь** (Anchor) label next to the portrait. **Якорь на фонтане** below the buttons means the anchor is at the fountain.
+
+The number can change when an injured clone rotates home. Check the status before engaging and check Poof availability on the Meepo who needs to escape.
+
+<br clear="left">
+
+</details>
+
 **Пример комбо · Combo example**<br>
 Схема одного варианта с ранним Poof. Порядок и интервалы зависят от ситуации.<br>
 Illustration of pre-Blink Poof. The sequence and timing vary in play.
