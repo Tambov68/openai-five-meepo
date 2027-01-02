@@ -1,3 +1,9 @@
+[v1.0.2]
+ru:
+- Автообновление теперь подхватывает файл из GitHub Releases с точками в имени (OpenAI.Five.Meepo.lua) и определяет путь текущего скрипта.
+en:
+- The auto-updater now recognizes GitHub Release assets with dots in the filename (OpenAI.Five.Meepo.lua) and resolves the active script path.
+
 [v1.0.1]
 ru:
 - Панель портретов учитывает место для статистики Dota и мини-карты. Если над портретами тесно, якорь и сетки отображаются под кнопками или сбоку.

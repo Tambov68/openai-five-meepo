@@ -9,8 +9,8 @@
     <a href="https://github.com/Tambov68/openai-five-meepo/stargazers"><img alt="Stars" src="https://img.shields.io/github/stars/Tambov68/openai-five-meepo?style=flat-square&amp;labelColor=111B2B&amp;color=F7BD59&amp;label=Stars"></a>
   </p>
   <p><a href="https://raw.githubusercontent.com/Tambov68/openai-five-meepo/main/OpenAI%20Five%20Meepo.lua"><img alt="Download / Скачать Lua" src="https://img.shields.io/badge/Download%20%2F%20%D0%A1%D0%BA%D0%B0%D1%87%D0%B0%D1%82%D1%8C-OpenAI%20Five%20Meepo.lua-55D7FF?style=for-the-badge&amp;labelColor=111B2B"></a></p>
-  <p><strong><a href="https://raw.githubusercontent.com/Tambov68/openai-five-meepo/main/docs/Meepo-Quickstart-Discord.mp4">▶ Скачать видео / Download · 1:30</a>　·　<a href="docs/Meepo-Settings.txt">⚙ Настройки / Settings · RU + EN</a></strong></p>
-  <sub>Independent project by <a href="https://github.com/Tambov68">kingpornhub</a> · Unaffiliated with OpenAI · <a href="version.txt">Version</a> · <a href="changelog.txt">Changelog</a></sub>
+  <p><strong><a href="https://raw.githubusercontent.com/Tambov68/openai-five-meepo/main/docs/Meepo-Quickstart-Discord.mp4">▶ Скачать видео / Download · 1:30</a>　·　<a href="docs/Meepo-Settings.txt">⚙ Настройки / Settings · RU + EN</a>　·　<a href="https://github.com/Tambov68/meepo-lobby-lab/tree/main/Umbrella">🧪 Тестовое лобби / Lobby Lab</a></strong></p>
+  <sub>Independent project by <a href="https://github.com/Tambov68">kingpornhub</a> · Unaffiliated with OpenAI · <a href="version.txt">Version</a> · <a href="changelog.txt">Changelog</a> · <a href="LICENSE">MIT License</a></sub>
 </div>
 
 <p align="center">
@@ -37,10 +37,10 @@
 
 С **01:00** смотри бой против пяти ботов, с **01:14** — Dig, с **01:23** — Poof. В файле — инструкция для ручной настройки. Клавиши из видео нужно назначить самостоятельно. **V** — удерживать для комбо, **G** — всем на фонтан, **F6** — включить или выключить автофарм.
 
-1. [Скачай Lua-файл](https://raw.githubusercontent.com/Tambov68/openai-five-meepo/main/OpenAI%20Five%20Meepo.lua) и сохрани его в папке `scripts` Umbrella под именем **`OpenAI Five Meepo.lua`**. Если браузер открыл код, нажми **Ctrl + S**. Проверь пробелы и расширение файла.
+1. [Скачай Lua-файл](https://raw.githubusercontent.com/Tambov68/openai-five-meepo/main/OpenAI%20Five%20Meepo.lua) и сохрани его в папке `scripts` Umbrella под именем **`OpenAI Five Meepo.lua`** (с `v1.0.2` обновлятор подхватывает и `OpenAI.Five.Meepo.lua` из Releases). Если браузер открыл код, нажми **Ctrl + S**.
 2. Убедись, что облачный Meepo от rayM выключен. Перезагрузи скрипты Umbrella.
 3. Открой **Heroes → Hero List → Meepo → Main Settings**, включи скрипт и назначь **Клавишу комбо**.
-4. В тестовом лобби проверь захват цели и ручной отвод одного клона. Для проверки якоря включи **«Якорь»** и дождись статуса **«Якорь на фонтане»** на панели.
+4. В тестовом лобби или в [Meepo Lobby Lab (Umbrella)](https://github.com/Tambov68/meepo-lobby-lab/tree/main/Umbrella) проверь захват цели и ручной отвод одного клона. Для проверки якоря включи **«Якорь»** и дождись статуса **«Якорь на фонтане»** на панели.
 
 [Возможности](#возможности) · [Клавиши](#клавиши) · [Вопросы](#вопросы) · [Сообщить об ошибке](https://github.com/Tambov68/openai-five-meepo/issues/new/choose)
 
@@ -173,7 +173,7 @@ flowchart TD
 
 These are three checks, with no fixed cast order. Disables, ability availability and predicted damage affect the decision. The HP values above are specific to this fight.
 
-[Окно для Poof / Poof timing](OpenAI%20Five%20Meepo.lua#L7243) · [Выбор действия / Rescue logic](OpenAI%20Five%20Meepo.lua#L8321)
+[Окно для Poof / Poof timing](OpenAI%20Five%20Meepo.lua#L7288) · [Выбор действия / Rescue logic](OpenAI%20Five%20Meepo.lua#L8366)
 
 </details>
 
@@ -218,10 +218,10 @@ Illustration of pre-Blink Poof. The sequence and timing vary in play.
 
 Jump to **01:00** for the five-bot fight, **01:14** for Dig or **01:23** for Poof. Follow the text guide to assign the suggested keys manually. Hold **V** for combo, press **G** to send all Meepos home and tap **F6** to toggle Auto Farm.
 
-1. [Download the script](https://raw.githubusercontent.com/Tambov68/openai-five-meepo/main/OpenAI%20Five%20Meepo.lua) into Umbrella’s `scripts` folder. Save it as **`OpenAI Five Meepo.lua`** with spaces. If your browser displays code, use **Ctrl + S**.
+1. [Download the script](https://raw.githubusercontent.com/Tambov68/openai-five-meepo/main/OpenAI%20Five%20Meepo.lua) into Umbrella’s `scripts` folder. Save it as **`OpenAI Five Meepo.lua`** (from `v1.0.2`, `OpenAI.Five.Meepo.lua` from Releases is recognized too). If your browser displays code, use **Ctrl + S**.
 2. Disable **Meepo by rayM** under **Scripts → List → Cloud scripts**. Reload Umbrella scripts.
 3. Open **Heroes → Hero List → Meepo → Main Settings**, enable the script and assign **Combo key**.
-4. Try focusing an enemy and moving one clone manually in a test lobby. To try the fountain anchor, enable it and watch the [HUD](#hud) for the anchor status.
+4. Try focusing an enemy and moving one clone manually in a test lobby or [Meepo Lobby Lab (Umbrella)](https://github.com/Tambov68/meepo-lobby-lab/tree/main/Umbrella). To try the fountain anchor, enable it and watch the [HUD](#hud) for the anchor status.
 
 <details>
 <summary>Compatibility and setup tips</summary>
@@ -308,6 +308,7 @@ Yes. Disable Poof travel under auto-farm. Combat and rescue settings are separat
 
 | Версия / Version | Изменения / Changes |
 |---|---|
+| **v1.0.2** | Автообновление подхватывает `OpenAI.Five.Meepo.lua` из Releases. · Auto-updater recognizes `OpenAI.Five.Meepo.lua` from Releases. |
 | **v1.0.1** | Панель клонов учитывает статистику и мини-карту. · The clone panel leaves space for stats and the minimap. |
 | **v1.0.0** | Обновления с GitHub и карточка версии. · GitHub updates and in-game release notes. |
 

@@ -2555,9 +2555,15 @@ for _, spec in ipairs(SafeguardRules.dodge_stats) do
 end
 
 local K = {
-    VERSION = "v1.0.1",
+    VERSION = "v1.0.2",
     DB_KEY = "meepo_pro",
     UPD_FILE = "OpenAI Five Meepo.lua",
+    UPD_LOCAL_FILES = {
+        "OpenAI Five Meepo.lua",
+        "OpenAI.Five.Meepo.lua",
+        "OpenAI_Five_Meepo.lua",
+        "openai-five-meepo.lua",
+    },
     UPD_CHECK_SEC = 1800,
     UPD_MIN_BYTES = 200000,
     UPD_MIRRORS = {
@@ -2567,8 +2573,8 @@ local K = {
         { name = "jsDelivr CDN", base = "https://cdn.jsdelivr.net/gh/Tambov68/openai-five-meepo@", bust = false },
     },
     UPDATE_NOTES = {
-        en = { "Added version checks, update cards, and protected script installation." },
-        ru = { "Добавлено автообновление с карточкой версии и защищённой установкой скрипта." },
+        en = { "Auto-updater now recognizes files downloaded from GitHub Releases with dots in the filename (OpenAI.Five.Meepo.lua)." },
+        ru = { "Автообновление теперь подхватывает файл из GitHub Releases с точками в имени (OpenAI.Five.Meepo.lua)." },
     },
     NET = "meepo_earthbind",
     POOF = "meepo_poof",
@@ -2754,16 +2760,55 @@ function ui.updater.can_open(path)
     return true
 end
 
+function ui.updater.inspect_local(path)
+    local body = ui.updater.read_file(path)
+    if type(body) ~= "string" or #body < K.UPD_MIN_BYTES then return nil end
+    if not body:find("Tambov68/openai-five-meepo", 1, true) then return nil end
+    return body:match('VERSION%s*=%s*"([^"]+)"') or ""
+end
+
 function ui.updater.script_path()
-    local relative = "scripts/" .. K.UPD_FILE
-    if ui.updater.can_open(relative) then return relative end
+    if type(debug) == "table" and type(debug.getinfo) == "function" then
+        local info = debug.getinfo(1, "S")
+        local source = type(info) == "table" and info.source or nil
+        if type(source) == "string" and source:sub(1, 1) == "@" then
+            local current = source:sub(2):gsub("\\", "/")
+            local leaf = current:match("[sS][cC][rR][iI][pP][tT][sS]/([^/]+%.lua)$")
+            if leaf then
+                local rel_leaf = "scripts/" .. leaf
+                if ui.updater.inspect_local(rel_leaf) ~= nil then return rel_leaf end
+            end
+            if current:lower():find("scripts/", 1, true) and current:lower():sub(-4) == ".lua" then
+                if ui.updater.inspect_local(current) ~= nil then return current end
+            end
+        end
+    end
     local root = ""
     if Engine and type(Engine.GetCheatDirectory) == "function" then
         root = tostring(Engine.GetCheatDirectory() or ""):gsub("\\", "/"):gsub("/+$", "")
     end
-    local absolute = root ~= "" and (root .. "/" .. relative) or ""
-    if ui.updater.path_safe(absolute) and ui.updater.can_open(absolute) then return absolute end
-    return nil
+    local names = {}
+    for _, name in ipairs(K.UPD_LOCAL_FILES) do
+        names[#names + 1] = name
+    end
+    for index = 1, 5 do
+        names[#names + 1] = string.format("OpenAI Five Meepo (%d).lua", index)
+        names[#names + 1] = string.format("OpenAI.Five.Meepo (%d).lua", index)
+    end
+    local fallback = nil
+    for _, name in ipairs(names) do
+        local relative = "scripts/" .. name
+        local ver = ui.updater.inspect_local(relative)
+        if ver == K.VERSION then return relative end
+        if ver ~= nil and fallback == nil then fallback = relative end
+        if root ~= "" then
+            local absolute = root .. "/" .. relative
+            local abs_ver = ui.updater.inspect_local(absolute)
+            if abs_ver == K.VERSION then return absolute end
+            if abs_ver ~= nil and fallback == nil then fallback = absolute end
+        end
+    end
+    return fallback
 end
 
 function ui.updater.write_file(path, body)
